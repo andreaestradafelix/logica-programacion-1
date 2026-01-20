@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input {
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .resultado {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            background-color: #28a745;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Comparación de Números</h1>
+    <p>¿Cuál es el número mayor, medio y menor?</p>
+
+
+    <label for="num1">Ingresa un número:</label>
+    <input type="number" name="num1" id="num1">
+    <label for="num2">Ingresa otro número:</label>
+    <input type="number" name="num2" id="num2">
+    <label for="num3">Ingresa un tercer número:</label>
+    <input type="number" name="num3" id="num3">
+
+    <br><br>
+
+    <button onclick="compararNumeros()">Comparar</button>
+
+
+    <div class="resultado" id="resultado"></div>
+
+    <script src="comparacion.js"></script>
+</body>
+
+</html>
